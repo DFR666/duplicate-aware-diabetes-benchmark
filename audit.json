@@ -1,0 +1,301 @@
+{
+  "n_rows": 2000,
+  "n_unique_vectors": 744,
+  "class_counts": {
+    "0": 1316,
+    "1": 684
+  },
+  "replication_hist": {
+    "1": 14,
+    "2": 272,
+    "3": 404,
+    "4": 41,
+    "5": 12,
+    "6": 1
+  },
+  "label_conflicts": 0,
+  "contamination": {
+    "42": {
+      "test_rows": 400,
+      "test_rows_with_twin": 380,
+      "train_patients": 735,
+      "test_patients": 327,
+      "patient_overlap": 318
+    },
+    "43": {
+      "test_rows": 400,
+      "test_rows_with_twin": 371,
+      "train_patients": 730,
+      "test_patients": 334,
+      "patient_overlap": 320
+    },
+    "44": {
+      "test_rows": 400,
+      "test_rows_with_twin": 367,
+      "train_patients": 728,
+      "test_patients": 327,
+      "patient_overlap": 311
+    },
+    "45": {
+      "test_rows": 400,
+      "test_rows_with_twin": 374,
+      "train_patients": 732,
+      "test_patients": 321,
+      "patient_overlap": 309
+    },
+    "46": {
+      "test_rows": 400,
+      "test_rows_with_twin": 361,
+      "train_patients": 725,
+      "test_patients": 326,
+      "patient_overlap": 307
+    },
+    "47": {
+      "test_rows": 400,
+      "test_rows_with_twin": 361,
+      "train_patients": 726,
+      "test_patients": 322,
+      "patient_overlap": 304
+    },
+    "48": {
+      "test_rows": 400,
+      "test_rows_with_twin": 346,
+      "train_patients": 718,
+      "test_patients": 327,
+      "patient_overlap": 301
+    },
+    "49": {
+      "test_rows": 400,
+      "test_rows_with_twin": 360,
+      "train_patients": 726,
+      "test_patients": 320,
+      "patient_overlap": 302
+    },
+    "50": {
+      "test_rows": 400,
+      "test_rows_with_twin": 350,
+      "train_patients": 717,
+      "test_patients": 328,
+      "patient_overlap": 301
+    },
+    "51": {
+      "test_rows": 400,
+      "test_rows_with_twin": 363,
+      "train_patients": 726,
+      "test_patients": 324,
+      "patient_overlap": 306
+    },
+    "52": {
+      "test_rows": 400,
+      "test_rows_with_twin": 358,
+      "train_patients": 726,
+      "test_patients": 326,
+      "patient_overlap": 308
+    },
+    "53": {
+      "test_rows": 400,
+      "test_rows_with_twin": 345,
+      "train_patients": 717,
+      "test_patients": 315,
+      "patient_overlap": 288
+    },
+    "54": {
+      "test_rows": 400,
+      "test_rows_with_twin": 354,
+      "train_patients": 722,
+      "test_patients": 336,
+      "patient_overlap": 314
+    },
+    "55": {
+      "test_rows": 400,
+      "test_rows_with_twin": 346,
+      "train_patients": 718,
+      "test_patients": 320,
+      "patient_overlap": 294
+    },
+    "56": {
+      "test_rows": 400,
+      "test_rows_with_twin": 363,
+      "train_patients": 727,
+      "test_patients": 336,
+      "patient_overlap": 319
+    },
+    "57": {
+      "test_rows": 400,
+      "test_rows_with_twin": 356,
+      "train_patients": 723,
+      "test_patients": 332,
+      "patient_overlap": 311
+    },
+    "58": {
+      "test_rows": 400,
+      "test_rows_with_twin": 365,
+      "train_patients": 726,
+      "test_patients": 331,
+      "patient_overlap": 313
+    },
+    "59": {
+      "test_rows": 400,
+      "test_rows_with_twin": 359,
+      "train_patients": 722,
+      "test_patients": 323,
+      "patient_overlap": 301
+    },
+    "60": {
+      "test_rows": 400,
+      "test_rows_with_twin": 356,
+      "train_patients": 725,
+      "test_patients": 320,
+      "patient_overlap": 301
+    },
+    "61": {
+      "test_rows": 400,
+      "test_rows_with_twin": 368,
+      "train_patients": 729,
+      "test_patients": 324,
+      "patient_overlap": 309
+    }
+  },
+  "grouped_split_sizes": [
+    {
+      "seed": 42,
+      "n_train_patients": 595,
+      "n_test_patients": 149,
+      "n_train": 1587,
+      "n_test": 413
+    },
+    {
+      "seed": 43,
+      "n_train_patients": 595,
+      "n_test_patients": 149,
+      "n_train": 1606,
+      "n_test": 394
+    },
+    {
+      "seed": 44,
+      "n_train_patients": 595,
+      "n_test_patients": 149,
+      "n_train": 1606,
+      "n_test": 394
+    },
+    {
+      "seed": 45,
+      "n_train_patients": 595,
+      "n_test_patients": 149,
+      "n_train": 1589,
+      "n_test": 411
+    },
+    {
+      "seed": 46,
+      "n_train_patients": 595,
+      "n_test_patients": 149,
+      "n_train": 1614,
+      "n_test": 386
+    },
+    {
+      "seed": 47,
+      "n_train_patients": 595,
+      "n_test_patients": 149,
+      "n_train": 1599,
+      "n_test": 401
+    },
+    {
+      "seed": 48,
+      "n_train_patients": 595,
+      "n_test_patients": 149,
+      "n_train": 1589,
+      "n_test": 411
+    },
+    {
+      "seed": 49,
+      "n_train_patients": 595,
+      "n_test_patients": 149,
+      "n_train": 1599,
+      "n_test": 401
+    },
+    {
+      "seed": 50,
+      "n_train_patients": 595,
+      "n_test_patients": 149,
+      "n_train": 1601,
+      "n_test": 399
+    },
+    {
+      "seed": 51,
+      "n_train_patients": 595,
+      "n_test_patients": 149,
+      "n_train": 1602,
+      "n_test": 398
+    },
+    {
+      "seed": 52,
+      "n_train_patients": 595,
+      "n_test_patients": 149,
+      "n_train": 1597,
+      "n_test": 403
+    },
+    {
+      "seed": 53,
+      "n_train_patients": 595,
+      "n_test_patients": 149,
+      "n_train": 1604,
+      "n_test": 396
+    },
+    {
+      "seed": 54,
+      "n_train_patients": 595,
+      "n_test_patients": 149,
+      "n_train": 1590,
+      "n_test": 410
+    },
+    {
+      "seed": 55,
+      "n_train_patients": 595,
+      "n_test_patients": 149,
+      "n_train": 1601,
+      "n_test": 399
+    },
+    {
+      "seed": 56,
+      "n_train_patients": 595,
+      "n_test_patients": 149,
+      "n_train": 1597,
+      "n_test": 403
+    },
+    {
+      "seed": 57,
+      "n_train_patients": 595,
+      "n_test_patients": 149,
+      "n_train": 1581,
+      "n_test": 419
+    },
+    {
+      "seed": 58,
+      "n_train_patients": 595,
+      "n_test_patients": 149,
+      "n_train": 1597,
+      "n_test": 403
+    },
+    {
+      "seed": 59,
+      "n_train_patients": 595,
+      "n_test_patients": 149,
+      "n_train": 1595,
+      "n_test": 405
+    },
+    {
+      "seed": 60,
+      "n_train_patients": 595,
+      "n_test_patients": 149,
+      "n_train": 1603,
+      "n_test": 397
+    },
+    {
+      "seed": 61,
+      "n_train_patients": 595,
+      "n_test_patients": 149,
+      "n_train": 1603,
+      "n_test": 397
+    }
+  ]
+}
