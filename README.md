@@ -20,6 +20,7 @@ The repository holds the duplicate audit, both split protocols, per-seed results
 | Path | Content |
 |---|---|
 | `experiment.py` | Duplicate audit, random split, patient-grouped split (20 seeds), figures |
+| `make_fig2.py` | Redraws the AUC comparison chart from `summary.csv` |
 | `make_fig4.py` | Redraws the SHAP bar chart |
 | `build_preprint.py` | Builds the manuscript DOCX from the text and figures |
 | `results_random.csv` | Per-seed metrics, Protocol A (random stratified split) |
